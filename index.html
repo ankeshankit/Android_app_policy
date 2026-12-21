@@ -1,260 +1,85 @@
-:root {
-  --bg: #081f18;
-  --surface: #10382d;
-  --surface-alt: #0c2b22;
-  --accent: #00c897;
-  --gold: #ffd54f;
-  --text: #f3faf7;
-  --muted: #b7e4d3;
-  --border: rgba(52, 211, 153, 0.28);
-  --link: #5eead4;
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Android Apps — Privacy Policies &amp; Terms</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <img src="math_masti/app-icon.png" alt="Android Apps Policies" />
+        <div>
+          <h1>Android App Policies</h1>
+          <p>Central Privacy Policy, Terms of Use &amp; Support Hub for all our Google Play apps</p>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html" class="active">All Apps</a>
+        <a href="math_masti/index.html">Math Masti</a>
+      </nav>
+    </div>
+  </header>
 
-* {
-  box-sizing: border-box;
-}
+  <main>
+    <div class="wrap">
+      <section class="card">
+        <span class="meta">Official Policy Portal • Google Play Compliant</span>
+        <h2>Our Published Apps</h2>
+        <p>
+          Select an app below to view its Overview, Privacy Policy, and Terms of Use.
+          Each app maintains its own dedicated legal pages tailored to its exact permissions,
+          age rating, and features.
+        </p>
+      </section>
 
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
-  background: radial-gradient(circle at top right, #134a3a 0%, var(--bg) 52%, #061611 100%);
-  color: var(--text);
-  line-height: 1.7;
-  min-height: 100vh;
-}
+      <div class="grid">
+        <!-- App 1: Math Masti -->
+        <section class="card app-card">
+          <div>
+            <div class="app-head">
+              <img src="math_masti/app-icon.png" alt="Math Masti Icon" />
+              <div>
+                <h3>Math Masti</h3>
+                <span>Education • All Ages (5-, 6–8, 9–13, 13+)</span>
+              </div>
+            </div>
+            <p>
+              Fun offline-first math &amp; A–Z alphabet learning app with voice guidance,
+              1–100 counting, multiplication tables, BODMAS, and 50 progressive levels.
+            </p>
+          </div>
+          <div class="btn-row">
+            <a class="btn" href="math_masti/index.html">Overview</a>
+            <a class="btn secondary" href="math_masti/privacy-policy.html">Privacy Policy</a>
+            <a class="btn secondary" href="math_masti/terms-of-use.html">Terms of Use</a>
+          </div>
+        </section>
 
-header {
-  background: linear-gradient(120deg, #00796b 0%, #0a3af0 55%, #6d28d9 100%);
-  padding: 2.2rem 1.25rem;
-  border-bottom: 3px solid var(--gold);
-  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
-}
+        <!--
+          To add your next app:
+          1. Create a folder like `my_next_app/` with index.html, privacy-policy.html, terms-of-use.html, and app-icon.png
+          2. Duplicate the <section class="card app-card"> block above and update the folder name, title, description, and links!
+        -->
+      </div>
 
-.wrap {
-  max-width: 920px;
-  margin: 0 auto;
-}
+      <section class="card">
+        <h2>Support &amp; Developer Contact</h2>
+        <ul>
+          <li><strong>Developer:</strong> [Your Developer / Studio Name]</li>
+          <li><strong>Support Email:</strong> <a href="mailto:support@mathmasti.app">support@mathmasti.app</a></li>
+          <li><strong>GitHub Repo:</strong> <a href="https://github.com/ankeshankit/Android_app_policy" target="_blank" rel="noopener noreferrer">ankeshankit/Android_app_policy</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
 
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-}
-
-.brand img {
-  width: 64px;
-  height: 64px;
-  border-radius: 16px;
-  border: 2px solid rgba(255, 255, 255, 0.55);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
-}
-
-.brand h1 {
-  margin: 0;
-  font-size: 1.9rem;
-  letter-spacing: 0.01em;
-}
-
-.brand p {
-  margin: 0.2rem 0 0;
-  color: #e6fff7;
-  font-size: 0.98rem;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.7rem;
-  margin-top: 1.25rem;
-}
-
-nav a {
-  text-decoration: none;
-  color: #07221b;
-  background: #ffffff;
-  font-weight: 700;
-  padding: 0.5rem 1rem;
-  border-radius: 999px;
-  font-size: 0.92rem;
-  transition: transform 0.12s ease, background 0.12s ease;
-}
-
-nav a:hover {
-  transform: translateY(-1px);
-  background: var(--gold);
-}
-
-nav a.active {
-  background: var(--gold);
-  color: #1f2937;
-}
-
-main {
-  padding: 2rem 1.25rem 3.5rem;
-}
-
-.card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 1.5rem 1.65rem;
-  margin-bottom: 1.25rem;
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
-}
-
-h2 {
-  color: var(--gold);
-  margin-top: 0;
-  font-size: 1.4rem;
-}
-
-h3 {
-  color: #6ee7b7;
-  margin-bottom: 0.35rem;
-  font-size: 1.08rem;
-}
-
-p, li {
-  color: var(--text);
-}
-
-ul, ol {
-  padding-left: 1.25rem;
-}
-
-a {
-  color: var(--link);
-}
-
-.meta {
-  display: inline-block;
-  background: rgba(255, 213, 79, 0.14);
-  color: var(--gold);
-  border: 1px solid rgba(255, 213, 79, 0.35);
-  border-radius: 999px;
-  padding: 0.25rem 0.85rem;
-  font-size: 0.86rem;
-  font-weight: 700;
-  margin-bottom: 0.75rem;
-}
-
-.callout {
-  background: var(--surface-alt);
-  border-left: 4px solid var(--accent);
-  border-radius: 12px;
-  padding: 0.95rem 1.15rem;
-  margin: 0.9rem 0;
-  color: var(--muted);
-}
-
-.callout.warn {
-  border-left-color: var(--gold);
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  margin-top: 0.75rem;
-  font-size: 0.94rem;
-}
-
-th, td {
-  border: 1px solid var(--border);
-  padding: 0.65rem 0.75rem;
-  text-align: left;
-  vertical-align: top;
-}
-
-th {
-  background: rgba(0, 200, 151, 0.18);
-  color: var(--gold);
-}
-
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1rem;
-}
-
-.btn {
-  display: inline-block;
-  margin-top: 0.6rem;
-  background: var(--accent);
-  color: #062119;
-  text-decoration: none;
-  font-weight: 800;
-  padding: 0.6rem 1.1rem;
-  border-radius: 12px;
-}
-
-.btn:hover {
-  background: var(--gold);
-}
-
-.btn.secondary {
-  background: rgba(255, 255, 255, 0.12);
-  color: var(--text);
-  border: 1px solid var(--border);
-}
-
-.btn.secondary:hover {
-  background: rgba(255, 213, 79, 0.22);
-  color: var(--gold);
-}
-
-.btn-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-  margin-top: 0.75rem;
-}
-
-.app-card {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.app-head {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
-  margin-bottom: 0.6rem;
-}
-
-.app-head img {
-  width: 58px;
-  height: 58px;
-  border-radius: 14px;
-  border: 2px solid rgba(255, 255, 255, 0.45);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
-  flex-shrink: 0;
-}
-
-.app-head h3 {
-  margin: 0;
-  color: var(--gold);
-  font-size: 1.25rem;
-}
-
-.app-head span {
-  display: block;
-  color: var(--muted);
-  font-size: 0.85rem;
-}
-
-footer {
-  text-align: center;
-  color: var(--muted);
-  font-size: 0.9rem;
-  padding: 1.5rem 1.25rem 2.5rem;
-  border-top: 1px solid var(--border);
-}
-
-code {
-  background: rgba(0, 0, 0, 0.35);
-  color: var(--gold);
-  padding: 0.12rem 0.4rem;
-  border-radius: 6px;
-  font-size: 0.9em;
-}
+  <footer>
+    <div class="wrap">
+      © 2026 [Your Developer / Studio Name] • All rights reserved.
+    </div>
+  </footer>
+</body>
+</html>
