@@ -1,49 +1,280 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>MathMasti Privacy Policy</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Math Masti</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <h1>Privacy Policy - MathMasti</h1>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <img src="app-icon.png" alt="Math Masti App Icon" />
+        <div>
+          <h1>Math Masti</h1>
+          <p>Privacy Policy — Google Play Families Policy, COPPA &amp; GDPR-K Compliant</p>
+        </div>
+      </div>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="privacy-policy.html" class="active">Privacy Policy</a>
+        <a href="terms-of-use.html">Terms of Use</a>
+      </nav>
+    </div>
+  </header>
 
-  <p>Last Updated: December 21, 2026</p>
+  <main>
+    <div class="wrap">
+      <section class="card">
+        <span class="meta">Effective Date: December 21, 2026 • Last Updated: December 21, 2026</span>
+        <h2>1. Introduction</h2>
+        <p>
+          This Privacy Policy explains how <strong>[Your Developer / Studio Name]</strong> ("we", "our", or "us")
+          handles information when you or your child use the <strong>Math Masti</strong> Android mobile application
+          (package name: <code>com.mathpulse.app</code>, referred to as the "App").
+        </p>
+        <p>
+          Math Masti is designed as an educational, offline-first app for learners across four age groups:
+          <strong>5 or Under</strong>, <strong>6–8</strong>, <strong>9–13</strong>, and <strong>13+</strong>.
+          We are committed to protecting the privacy of all users, especially children, in accordance with
+          the <strong>Google Play Families Policy</strong>, the <strong>Children's Online Privacy Protection Act (COPPA)</strong>,
+          the <strong>General Data Protection Regulation (GDPR / GDPR-K)</strong>, the <strong>California Consumer Privacy Act (CCPA/CPRA)</strong>,
+          and applicable Indian data protection laws (including the Digital Personal Data Protection Act, 2023).
+        </p>
+        <div class="callout warn">
+          <strong>Important note for parents &amp; guardians:</strong> Please replace bracketed placeholders such as
+          <code>[Your Developer / Studio Name]</code> and <code>support@mathmasti.app</code> with your verified
+          developer details before publishing this page on GitHub Pages.
+        </div>
+      </section>
 
-  <h2>1. Introduction</h2>
-  <p>
-    Welcome to MathMasti. This Privacy Policy explains
-    how information may be collected, used and protected
-    when you use our application.
-  </p>
+      <section class="card">
+        <h2>2. Information We Do <em>Not</em> Collect</h2>
+        <p>Math Masti does <strong>not</strong> require registration, login, or personal profiles. We do <strong>not</strong> collect, store on our servers, or sell:</p>
+        <ul>
+          <li>Real names, email addresses, phone numbers, home addresses, or social media accounts</li>
+          <li>Precise or coarse GPS location</li>
+          <li>Contacts, SMS messages, call logs, photos, files, or media</li>
+          <li>Audio recordings or voice data (we do <strong>not</strong> request microphone permission)</li>
+          <li>Camera images or biometric identifiers (we do <strong>not</strong> request camera permission)</li>
+          <li>Health, financial, or payment card details (all purchases are processed exclusively by Google Play)</li>
+        </ul>
+      </section>
 
-  <h2>2. Information Collection</h2>
-  <p>
-    The information collected depends on the features
-    and third-party services used by the application.
-  </p>
+      <section class="card">
+        <h2>3. Information Stored Locally on Your Device</h2>
+        <p>
+          To provide a smooth offline learning experience, the App generates an anonymous local identifier
+          and stores the following preferences and learning records strictly on your device using Android
+          <strong>Jetpack DataStore</strong> and <strong>Room Database</strong>:
+        </p>
+        <ul>
+          <li>Selected age group (<strong>5 or Under</strong>, <strong>6–8</strong>, <strong>9–13</strong>, or <strong>13+</strong>)</li>
+          <li>Selected app language (English, Français, Italiana, हिंदी, or Português)</li>
+          <li>Local display nickname (auto-generated non-identifying label, e.g., <code>MathMasti###</code>)</li>
+          <li>Sound settings (Touch Sound, Game Sound, Background Sound toggle, and selected background track)</li>
+          <li>Learning progress: completed counting tables, unlocked levels, stars, quiz accuracy, session history, daily streak, and mistake review book</li>
+          <li>Virtual reward coins balance (applicable only for ages <strong>9–13</strong> and <strong>13+</strong>; no coin reward system is used for ages <strong>5 or Under</strong> or <strong>6–8</strong>)</li>
+          <li>Local entitlement flags indicating whether Remove Ads or a Premium Subscription is active</li>
+        </ul>
+        <p>
+          We do not upload these records to our own servers. Because Android's standard <code>allowBackup</code>
+          setting is enabled, your device's operating system may optionally back up local app data to your
+          personal Google Drive account if you have Android Backup enabled in your device settings.
+        </p>
+      </section>
 
-  <h2>3. Advertising</h2>
-  <p>
-    Advertising services, if enabled, may collect
-    information according to their own privacy policies.
-  </p>
+      <section class="card">
+        <h2>4. Android Permissions Used</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Permission</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>INTERNET</code></td>
+              <td>Used solely by Google AdMob (to load policy-appropriate ads), Google User Messaging Platform (consent), and Google Play Billing (to process and restore optional purchases).</td>
+            </tr>
+            <tr>
+              <td><code>ACCESS_NETWORK_STATE</code></td>
+              <td>Allows AdMob and Google Play Billing to detect whether an internet connection is available.</td>
+            </tr>
+            <tr>
+              <td><code>com.android.vending.BILLING</code></td>
+              <td>Enables optional in-app purchases and subscriptions via Google Play Billing.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
 
-  <h2>4. Data Security</h2>
-  <p>
-    We take reasonable measures to protect user information.
-  </p>
+      <section class="card">
+        <h2>5. On-Device Voice Teacher (Text-to-Speech)</h2>
+        <p>
+          Math Masti uses Android's built-in, <strong>on-device Text-to-Speech (TTS)</strong> engine to read
+          numbers, alphabet letters, words, and counting prompts aloud in your selected language.
+          No microphone access is requested, no audio is recorded, and no speech data is collected by us.
+          Voice packs are managed by Android / Google Speech Services on your device.
+        </p>
+      </section>
 
-  <h2>5. Children's Privacy</h2>
-  <p>
-    Our application follows applicable child privacy
-    requirements based on its declared target audience.
-  </p>
+      <section class="card">
+        <h2>6. Age-Group Screening &amp; Advertising (Google AdMob)</h2>
+        <p>
+          On first launch, Math Masti presents a <strong>neutral age-group screen</strong> (mandatory before
+          entering the app; changeable anytime in Home or Settings). We configure <strong>Google AdMob</strong>
+          and the <strong>Google User Messaging Platform (UMP)</strong> strictly based on the selected age group:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Age Group</th>
+              <th>AdMob Configuration</th>
+              <th>Ad Formats Shown</th>
+              <th>Personalized Ads?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>5 or Under</strong> &amp; <strong>6–8</strong></td>
+              <td><code>TAG_FOR_CHILD_DIRECTED_TREATMENT_TRUE</code>, <code>MAX_AD_CONTENT_RATING_G</code>, UMP under-age-of-consent enabled</td>
+              <td>Banner ads only (removed if user purchases Remove Ads or subscribes)</td>
+              <td><strong>No</strong> — contextual / non-personalized only</td>
+            </tr>
+            <tr>
+              <td><strong>9–13</strong></td>
+              <td><code>TAG_FOR_CHILD_DIRECTED_TREATMENT_TRUE</code>, <code>MAX_AD_CONTENT_RATING_G</code>, UMP under-age-of-consent enabled</td>
+              <td>Banner ads only (removed with active subscription or Remove Ads)</td>
+              <td><strong>No</strong> — contextual / non-personalized only</td>
+            </tr>
+            <tr>
+              <td><strong>13+</strong></td>
+              <td><code>TAG_FOR_CHILD_DIRECTED_TREATMENT_FALSE</code>, <code>MAX_AD_CONTENT_RATING_PG</code>, UMP consent flow where required</td>
+              <td>Banner ads, plus an interstitial ad <strong>only</strong> when tapping <em>Review Result</em> while unsubscribed</td>
+              <td>Only where legally permitted and after user consent via UMP (where applicable)</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          For users in the EEA, UK, or other regions requiring consent, Google UMP manages consent preferences
+          before ad requests are made. Third-party ad SDKs (Google Mobile Ads SDK) may automatically collect
+          limited technical/diagnostic signals such as device type, OS version, approximate IP-derived region,
+          app interaction events, and (only for eligible 13+ users where permitted) advertising identifiers
+          solely to serve, measure, and prevent fraud in ads.
+        </p>
+        <p>
+          Learn more about how Google handles data in ads:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> |
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a>
+        </p>
+      </section>
 
-  <h2>6. Contact Us</h2>
-  <p>
-    Email: rambaliroy04@gmail.com
-  </p>
+      <section class="card">
+        <h2>7. In-App Purchases &amp; Subscriptions (Google Play Billing)</h2>
+        <p>
+          All optional purchases are handled exclusively by <strong>Google Play Billing</strong>. We never
+          receive or store your credit card, UPI, bank, or billing address details. We receive only a
+          purchase token and entitlement status from Google Play to unlock purchased features:
+        </p>
+        <ul>
+          <li><strong>Ages 5 or Under &amp; 6–8:</strong> All educational content is <strong>100% free</strong>. An optional one-time purchase (<code>remove_ads</code>) permanently removes banner ads.</li>
+          <li><strong>Ages 9–13 &amp; 13+:</strong> Optional auto-renewing subscriptions (<code>premium_monthly</code> and <code>premium_yearly</code>) unlock all 50 levels × 3 difficulties and remove all ads (including Review Result interstitials for 13+).</li>
+        </ul>
+        <p>
+          Google's privacy policy applies to payment processing:
+          <a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Optional Online Features (Two-Player / Firebase)</h2>
+        <p>
+          The current release runs Two-Player mode locally on one device (pass-and-play / split-screen) and
+          uses a local practice bot fallback when online multiplayer is not configured. If a future update
+          enables live online duels via <strong>Google Firebase Anonymous Authentication</strong> and
+          <strong>Firebase Realtime Database</strong>, only an anonymous user ID, local nickname, temporary
+          room code, and in-match quiz score will be processed to match players in real time. No email or
+          personal identity will be required.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>9. Third-Party Services Used in This App</h2>
+        <ul>
+          <li><strong>Google AdMob (Mobile Ads SDK)</strong> — <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob &amp; Privacy</a></li>
+          <li><strong>Google User Messaging Platform (UMP)</strong> — consent management for applicable regions</li>
+          <li><strong>Google Play Billing</strong> — <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms</a></li>
+          <li><strong>Android System Text-to-Speech</strong> — on-device speech synthesis</li>
+          <li><strong>Google Firebase</strong> <em>(inactive unless enabled in a future release)</em> — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>10. Data Retention &amp; Deletion (Including Your Rights)</h2>
+        <p>
+          Because Math Masti stores learning data strictly on your device and requires no account:
+        </p>
+        <ul>
+          <li><strong>Delete all local app data immediately:</strong> Go to Android <em>Settings → Apps → Math Masti → Storage → Clear Storage / Clear Data</em>, or uninstall the app.</li>
+          <li><strong>Manage Android Backup:</strong> Disable or remove app backup data in your device's Google Drive backup settings.</li>
+          <li><strong>Manage Ad Identifiers &amp; Personalization (13+):</strong> Adjust or reset your Advertising ID in Android <em>Settings → Privacy → Ads</em>.</li>
+          <li><strong>Parental Requests (COPPA / GDPR-K):</strong> Parents or legal guardians may contact us anytime at <a href="mailto:support@mathmasti.app">support@mathmasti.app</a> to ask questions about data practices or request assistance regarding third-party services used by the App.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>11. Google Play Data Safety Summary</h2>
+        <p>For transparency, here is a summary aligned with the App's Google Play Data Safety disclosure:</p>
+        <ul>
+          <li><strong>Account creation required:</strong> No</li>
+          <li><strong>Data collected by developer servers:</strong> None (all learning progress is local)</li>
+          <li><strong>Data potentially processed/shared by third-party SDKs (AdMob, UMP, Play Billing):</strong> Approximate location (IP-derived), app interactions, diagnostics/performance data, device or other IDs (non-personalized and child-directed restricted for under-13 users)</li>
+          <li><strong>Purchase history:</strong> Handled by Google Play Billing (non-consumable / subscription entitlement checks)</li>
+          <li><strong>Data encryption in transit:</strong> Yes (HTTPS/TLS for all AdMob, UMP, and Google Play Billing communications)</li>
+          <li><strong>Children's data protection:</strong> Complies with Google Play Families Policy (no behavioral advertising or remarketing to children under 13)</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>12. Security</h2>
+        <p>
+          All network requests made by integrated Google SDKs (AdMob, UMP, and Google Play Billing) use
+          encrypted HTTPS/TLS connections. Local learning data is stored in Android's private application
+          sandbox, inaccessible to other apps. However, no method of electronic storage is 100% immune
+          to risk, and we encourage keeping your Android device updated with the latest security patches.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>13. Changes to This Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time (for example, if we add new features or
+          update SDKs). Any updates will be posted on this page with an updated <em>Last Updated</em> date.
+          For material changes affecting children's privacy, we will also reflect the change in the app's
+          Google Play listing and in-app Privacy Policy summary.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>14. Contact Us</h2>
+        <p>If you have any questions, concerns, or requests regarding this Privacy Policy or children's privacy:</p>
+        <ul>
+          <li><strong>Developer / Publisher:</strong> [Your Developer / Studio Name]</li>
+          <li><strong>Email:</strong> <a href="mailto:support@mathmasti.app">support@mathmasti.app</a></li>
+          <li><strong>Location / Country:</strong> [Your City, Country]</li>
+          <li><strong>App Name &amp; Package:</strong> Math Masti (<code>com.mathpulse.app</code>)</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © 2026 Math Masti • <a href="terms-of-use.html">Terms of Use</a> • <a href="index.html">Overview</a>
+    </div>
+  </footer>
 </body>
 </html>
