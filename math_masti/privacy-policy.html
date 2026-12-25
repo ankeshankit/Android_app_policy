@@ -28,8 +28,16 @@
   <main>
     <div class="wrap">
       <section class="card">
-        <span class="meta">Effective Date: December 21, 2026 • Last Updated: December 21, 2026</span>
+        <span class="meta">Effective Date: December 21, 2026 • Last Updated: December 26, 2026 (v1.0.0)</span>
         <h2>1. Introduction</h2>
+        <div class="callout">
+          <strong>Version 1.0.0 Release Notice:</strong> Math Masti <strong>v1.0.0</strong> is released
+          <strong>completely ad-free, without active in-app purchases, and without subscriptions</strong>.
+          Advertising (<code>AD_ID</code> / <code>ACCESS_ADSERVICES_*</code>) and Google Play Billing
+          (<code>BILLING</code>) permissions are removed from the v1.0.0 release build, and no AdMob or
+          Play Billing requests are made. Sections 6 and 7 below describe optional features planned only
+          if enabled in a future version (v2.0+) and will be accompanied by updated store disclosures.
+        </div>
         <p>
           This Privacy Policy explains how <strong>[Your Developer / Studio Name]</strong> ("we", "our", or "us")
           handles information when you or your child use the <strong>Math Masti</strong> Android mobile application
@@ -87,7 +95,7 @@
       </section>
 
       <section class="card">
-        <h2>4. Android Permissions Used</h2>
+        <h2>4. Android Permissions Used (v1.0.0)</h2>
         <table>
           <thead>
             <tr>
@@ -98,18 +106,23 @@
           <tbody>
             <tr>
               <td><code>INTERNET</code></td>
-              <td>Used solely by Google AdMob (to load policy-appropriate ads), Google User Messaging Platform (consent), and Google Play Billing (to process and restore optional purchases).</td>
+              <td>Declared for standard app connectivity (for example, opening external legal/support links when tapped by the user and optional future versions). No learning data is uploaded to developer servers.</td>
             </tr>
             <tr>
               <td><code>ACCESS_NETWORK_STATE</code></td>
-              <td>Allows AdMob and Google Play Billing to detect whether an internet connection is available.</td>
-            </tr>
-            <tr>
-              <td><code>com.android.vending.BILLING</code></td>
-              <td>Enables optional in-app purchases and subscriptions via Google Play Billing.</td>
+              <td>Allows the App to detect whether a network connection is available.</td>
             </tr>
           </tbody>
         </table>
+        <p>
+          <strong>Permissions intentionally <em>removed</em> in v1.0.0:</strong>
+          <code>com.google.android.gms.permission.AD_ID</code>,
+          <code>android.permission.ACCESS_ADSERVICES_AD_ID</code>,
+          <code>android.permission.ACCESS_ADSERVICES_ATTRIBUTION</code>,
+          <code>android.permission.ACCESS_ADSERVICES_TOPICS</code>, and
+          <code>com.android.vending.BILLING</code> are stripped from the v1.0.0 release manifest.
+          No camera, microphone, location, contacts, or storage permissions are requested.
+        </p>
       </section>
 
       <section class="card">
@@ -123,7 +136,12 @@
       </section>
 
       <section class="card">
-        <h2>6. Age-Group Screening &amp; Advertising (Google AdMob)</h2>
+        <h2>6. Age-Group Screening &amp; Advertising <em>(Disabled in v1.0.0 — Planned for Future v2.0+)</em></h2>
+        <div class="callout">
+          <strong>Inactive in v1.0.0:</strong> No ads are initialized, requested, or displayed anywhere in
+          version 1.0.0. The table below documents how Google AdMob will be configured strictly if enabled
+          in a future update.
+        </div>
         <p>
           On first launch, Math Masti presents a <strong>neutral age-group screen</strong> (mandatory before
           entering the app; changeable anytime in Home or Settings). We configure <strong>Google AdMob</strong>
@@ -174,7 +192,12 @@
       </section>
 
       <section class="card">
-        <h2>7. In-App Purchases &amp; Subscriptions (Google Play Billing)</h2>
+        <h2>7. In-App Purchases &amp; Subscriptions <em>(Disabled in v1.0.0 — Planned for Future v2.0+)</em></h2>
+        <div class="callout">
+          <strong>Inactive in v1.0.0:</strong> No in-app purchases or subscriptions are active in version
+          1.0.0. All learning features are free to use (ages 9–13 &amp; 13+ unlock levels using free in-game
+          coins earned by scoring 80%+).
+        </div>
         <p>
           All optional purchases are handled exclusively by <strong>Google Play Billing</strong>. We never
           receive or store your credit card, UPI, bank, or billing address details. We receive only a
@@ -182,7 +205,7 @@
         </p>
         <ul>
           <li><strong>Ages 5 or Under &amp; 6–8:</strong> All educational content is <strong>100% free</strong>. An optional one-time purchase (<code>remove_ads</code>) permanently removes banner ads.</li>
-          <li><strong>Ages 9–13 &amp; 13+:</strong> Optional auto-renewing subscriptions (<code>premium_monthly</code> and <code>premium_yearly</code>) unlock all 50 levels × 3 difficulties and remove all ads (including Review Result interstitials for 13+).</li>
+          <li><strong>Ages 9–13 &amp; 13+:</strong> Optional auto-renewing subscriptions (<code>premium_weekly</code>, <code>premium_monthly</code>, and <code>premium_yearly</code>) unlock all 50 levels × 3 difficulties and remove all ads (including Review Result interstitials for 13+).</li>
         </ul>
         <p>
           Google's privacy policy applies to payment processing:
@@ -227,15 +250,15 @@
       </section>
 
       <section class="card">
-        <h2>11. Google Play Data Safety Summary</h2>
-        <p>For transparency, here is a summary aligned with the App's Google Play Data Safety disclosure:</p>
+        <h2>11. Google Play Data Safety Summary (v1.0.0)</h2>
+        <p>For transparency, here is a summary aligned with Math Masti <strong>v1.0.0</strong>:</p>
         <ul>
           <li><strong>Account creation required:</strong> No</li>
-          <li><strong>Data collected by developer servers:</strong> None (all learning progress is local)</li>
-          <li><strong>Data potentially processed/shared by third-party SDKs (AdMob, UMP, Play Billing):</strong> Approximate location (IP-derived), app interactions, diagnostics/performance data, device or other IDs (non-personalized and child-directed restricted for under-13 users)</li>
-          <li><strong>Purchase history:</strong> Handled by Google Play Billing (non-consumable / subscription entitlement checks)</li>
-          <li><strong>Data encryption in transit:</strong> Yes (HTTPS/TLS for all AdMob, UMP, and Google Play Billing communications)</li>
-          <li><strong>Children's data protection:</strong> Complies with Google Play Families Policy (no behavioral advertising or remarketing to children under 13)</li>
+          <li><strong>Data collected or shared by developer servers:</strong> None (all learning progress stays strictly on your device)</li>
+          <li><strong>Advertising &amp; Advertising ID:</strong> Disabled and removed in v1.0.0 (no ads shown, no <code>AD_ID</code> permission)</li>
+          <li><strong>In-app purchases &amp; subscriptions:</strong> Disabled and removed in v1.0.0 (no <code>BILLING</code> permission)</li>
+          <li><strong>Data encryption in transit:</strong> Yes (any optional future network/SDK communications use HTTPS/TLS)</li>
+          <li><strong>Children's data protection:</strong> Complies with Google Play Families Policy (no behavioral advertising, tracking, or remarketing)</li>
         </ul>
       </section>
 
